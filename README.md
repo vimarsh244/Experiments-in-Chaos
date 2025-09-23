@@ -13,6 +13,17 @@ two parts:
 
 ### Chua circuit
 
+![Chua circuit](./chua_fractals/outputs/chua_attractor_3d.png)
+
+![Chua projections](./chua_fractals/outputs/chua_attractor_projections.png)
+
+![](./chua_fractals/outputs/chua_ftle.png)
+
+trying to find points of stabillty - kind of like a fractal trying to do
+
+
+![escape time plot](./chua_fractals/outputs/chua_escape_time.png)
+
 electronic circuit - on varying R (resistance) trying to see where period doubling will happen
 
 inspired from this paper: [Reconstructing bifurcation diagrams of chaotic circuits

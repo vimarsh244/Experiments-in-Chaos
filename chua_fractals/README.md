@@ -10,6 +10,7 @@ Files
 - basin_of_attraction.py: Illustrative basin plot for a multistable setup.
 - ftle_field.py: FTLE field via finite-difference Jacobian.
 - recurrence_analysis.py: Recurrence Plot from simulated (or CSV) time series.
+- bifurcation_diagram.py: Bifurcation diagram via parameter sweep and Poincaré crossings.
 
 Outputs are saved under outputs/.
 
@@ -20,8 +21,10 @@ Usage
 - python chua_fractals/basin_of_attraction.py
 - python chua_fractals/ftle_field.py
 - python chua_fractals/recurrence_analysis.py  # or pass a CSV path in code
+- python chua_fractals/bifurcation_diagram.py   # default alpha-sweep; edit file to change parameter
 
 Notes
 - FTLE via finite-difference Jacobian is expensive; start with small grids.
 - Basin multistability parameters are illustrative; adjust to find coexisting attractors.
 - For experimental data, adapt recurrence_analysis.py to load your CSV.
+- Bifurcation diagram: increase T_total and n_params for cleaner structure; try sweeping alpha, m0, or m1.
